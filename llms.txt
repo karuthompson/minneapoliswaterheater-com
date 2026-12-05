@@ -1,0 +1,14 @@
+# Minneapolis Water Heater
+
+> Water heater replacement in Minneapolis and the nearby suburbs. Homeowners answer four questions (or text a photo of the label to (651) 364-9266) and see an installed price right away. A licensed, independent local plumber confirms the price and does the job; the permit and haul-away are included. A Plumb service, run by Navo Lab L.L.C. in Minneapolis.
+
+## Pages
+- [Get a price](https://minneapoliswaterheater.com/quote): the instant price form
+- [Pricing](https://minneapoliswaterheater.com/pricing): typical Twin Cities cost from 4,429 St. Paul permit records (median $2,000, middle half $1,200 to $2,950)
+- [How it works](https://minneapoliswaterheater.com/how-it-works)
+- [Service areas](https://minneapoliswaterheater.com/service-areas)
+- [About](https://minneapoliswaterheater.com/about)
+- [Contact](https://minneapoliswaterheater.com/contact)
+
+## Related
+- [Plumb](https://plumbhomeservices.com): the home repair app behind this site
