@@ -1,4 +1,4 @@
-window.WH={"api": "https://dupe-demo-v3.replit.app/api/site-leads", "site": "minneapoliswaterheater.com", "zipHint":"55409","page_city": "Minneapolis"};
+window.WH={"api": "https://dupe-demo-v3.replit.app/api/site-leads", "site": "minneapoliswaterheater.com", "zipHint":"55409","page_city": "Minneapolis", "title": "Get your instant price"};
 
 (function(){
   var STEPS=[
@@ -17,7 +17,7 @@ window.WH={"api": "https://dupe-demo-v3.replit.app/api/site-leads", "site": "min
   function mount(root){
     var state={i:0,a:{}};
     root.innerHTML='';
-    var head=el('div',{'class':'quiz-head'},'<div class="quiz-title">Get your instant price</div><div class="quiz-step"></div>');
+    var head=el('div',{'class':'quiz-head'},'<div class="quiz-title">'+(window.WH.title||'Get your instant price')+'</div><div class="quiz-step"></div>');
     var bar=el('div',{'class':'bar'},'<span></span>');
     var body=el('div',{'class':'q'});
     var photo=el('div',{'class':'quiz-photo'},'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1769e0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg><span>Easier? <a href="sms:+16513649266">Text a photo of the label</a> to (651) 364-9266.</span>');
