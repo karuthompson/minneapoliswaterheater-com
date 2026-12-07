@@ -105,6 +105,7 @@ section{padding:84px 0}
 .sign{display:flex;gap:14px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
 .sign .ic{flex:none;width:44px;height:44px;border-radius:12px;background:var(--hot-soft);display:grid;place-items:center}
 .areas{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.areas a.chip-link{border:1px solid var(--line);border-radius:999px;padding:8px 15px;font-weight:700;font-size:.92rem;text-decoration:none;color:var(--navy)}
 .areas span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 15px;font-weight:600;font-size:.92rem}
 details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:0 22px;margin-bottom:12px}
 summary{cursor:pointer;list-style:none;padding:20px 0;font:700 1.05rem Manrope,sans-serif;color:var(--navy);display:flex;justify-content:space-between;gap:16px}
@@ -121,5 +122,7 @@ footer.site a{color:#d6e3f1;text-decoration:none;display:block;margin-bottom:8px
 footer.site .legal{border-top:1px solid rgba(255,255,255,.12);margin-top:36px;padding-top:20px;font-size:.82rem}
 @media (max-width:900px){footer.site .cols{grid-template-columns:1fr 1fr}}
 .mobile-cta{display:none}
+@media (max-width:700px){.topbar span{display:none}.topbar .wrap{padding-top:6px;padding-bottom:6px}
+.hero{padding:20px 0 36px}.hero .photos .sm{display:none}.lede{font-size:1.05rem}.trust{margin-bottom:12px}}
 @media (max-width:700px){.mobile-cta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;gap:10px}
 .mobile-cta .btn{flex:1;padding:14px}body{padding-bottom:80px}}

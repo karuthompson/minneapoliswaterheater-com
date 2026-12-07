@@ -12,3 +12,5 @@
 
 ## Related
 - [Plumb](https://plumbhomeservices.com): the home repair app behind this site
+- [St. Paul Water Heater](https://stpaulwaterheater.com): the same service for St. Paul
+- [Minneapolis Furnace Replacement](https://minneapolisfurnacereplacement.com): furnace replacement in the Minneapolis metro, also a Plumb service
