@@ -29,6 +29,7 @@ header.site .wrap{display:flex;align-items:center;justify-content:space-between;
 @media (max-width:420px){.logo-text{font-size:1.05rem}.logo-text small{font-size:.6rem;letter-spacing:.2em}}
 nav.main{display:flex;gap:26px}nav.main a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.95rem}nav.main a:hover{color:var(--blue)}
 .head-cta{display:flex;gap:10px}.head-cta .btn{padding:11px 18px;font-size:.92rem;white-space:nowrap}
+.hide-md{}@media (max-width:1180px){.head-cta .hide-md{display:none}}
 .menu-btn{display:none;background:none;border:0;padding:8px;cursor:pointer}
 @media (max-width:980px){nav.main{display:none}.head-cta .btn-line{display:none}.menu-btn{display:block}
 nav.main.open{display:flex;flex-direction:column;position:absolute;top:74px;left:0;right:0;background:#fff;padding:18px 24px;border-bottom:1px solid var(--line);gap:14px}}
@@ -129,4 +130,4 @@ footer.site .legal{border-top:1px solid rgba(255,255,255,.12);margin-top:36px;pa
 @media (max-width:700px){.topbar span{display:none}.topbar .wrap{padding-top:6px;padding-bottom:6px}
 .hero{padding:20px 0 36px}.hero .photos .sm{display:none}.lede{font-size:1.05rem}.trust{margin-bottom:12px}}
 @media (max-width:700px){.mobile-cta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;gap:10px}
-.mobile-cta .btn{flex:1;padding:14px}body{padding-bottom:80px}}
+.mobile-cta .btn{flex:1;padding:14px}.mobile-cta .btn-icon{flex:0 0 52px;padding:14px 0}body{padding-bottom:80px}}
