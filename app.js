@@ -92,13 +92,15 @@ window.WH={"api": "https://app.plumbhomeservices.com/api/site-leads", "site": "m
          :'<p>Your price needs one more look. A photo of the label is the fastest way.</p>');
       if(plumbUrl){
         html+='<a class="btn btn-hot" style="width:100%" href="'+esc(plumbUrl)+'">Add a photo and get your confirmed price</a>'+
-          '<p style="font-size:.9em;color:#5b6b7d;margin-top:.6em">Opens Plumb in your browser. Nothing to download. Snap the label on your tank and licensed local plumbers send their real price.</p>'+
+          '<p style="font-size:.9em;color:#5b6b7d;margin-top:.6em">Opens Plumb in your browser. Nothing to download. Snap the label on your tank and local pros send their real price.</p>'+
           '<p style="font-size:.9em;margin:0"><a href="sms:+16513649266">Or text a photo to (651) 364-9266</a></p>';
       } else {
         html+='<p><b>What happens next:</b> we text you from (651) 364-9266 to confirm a couple of details, usually a photo of the label. Then you get the confirmed price and pick a time.</p>'+
           '<a class="btn btn-line" href="sms:+16513649266">Text us a photo now</a>';
       }
       body.innerHTML=html+'</div>';
+      var mc=document.querySelector('.mobile-cta');if(mc)mc.style.display='none'; // it would cover the main button on a phone
+      root.style.scrollMarginTop='90px';root.scrollIntoView({block:'start'});
       try{if(window.gtag)gtag('event','generate_lead')}catch(e){}
     }
     render();
